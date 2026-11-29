@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sphere Brain Format — .brain</title>
+<meta name="description" content="The Sphere Brain Format (SBF 1.0): one subject as a sphere of points and reasoned synapses, in a plain-text .brain file anyone can read, check, and build on.">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px 16px 48px;
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #101418; color: #f2f4f6; line-height: 1.5;
+  }
+  main { max-width: 560px; margin: 0 auto; }
+  h1 { font-size: 2rem; margin: 0 0 4px; letter-spacing: .02em; }
+  .tagline { font-size: 1.1rem; color: #ffd166; margin: 0 0 20px; font-weight: 600; }
+  .intro { font-size: 1rem; color: #cfd8dc; margin: 0 0 28px; }
+  .case {
+    background: #1a2129; border: 1px solid #2c3844; border-radius: 14px;
+    padding: 20px 18px 22px; margin: 0 0 22px;
+  }
+  .case h2 { font-size: 1.45rem; margin: 0 0 6px; }
+  .case p { margin: 0 0 18px; color: #cfd8dc; }
+  a.download {
+    display: block; text-align: center; text-decoration: none;
+    background: #ffd166; color: #101418; font-weight: 800;
+    font-size: 1.3rem; padding: 20px 12px; border-radius: 12px; min-height: 64px;
+  }
+  a.download:active { background: #f4b942; }
+  a.open {
+    display: block; text-align: center; margin-top: 14px;
+    color: #8ecae6; font-size: 1.05rem; padding: 10px;
+  }
+  .qr { display: block; width: 220px; height: 220px; margin: 16px auto 4px; border-radius: 12px; }
+  .qrcap { text-align: center; color: #90a4ae; font-size: .95rem; margin: 0 0 6px; }
+  .howto {
+    background: #141a20; border: 1px solid #2c3844; border-radius: 14px;
+    padding: 18px; margin-top: 30px;
+  }
+  .howto h2 { font-size: 1.2rem; margin: 0 0 10px; }
+  .howto p { margin: 6px 0; font-size: 1.05rem; }
+  footer { margin-top: 34px; color: #90a4ae; font-size: .95rem; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <h1>🧠 Sphere Brain Format — .brain</h1>
+  <p class="tagline">The brain is a file format.</p>
+  <p class="intro">
+    A <strong>sphere brain</strong> is one subject — an unsolved case, a book, a painting,
+    a city under ash — mapped as a sphere: a core, rings of points, and synapses that
+    each carry their reason. An SBF <strong>.brain</strong> file holds that map as
+    plain-text JSON: read it in any text editor, check it with the validator, build
+    your own with the kit. The <strong>.html</strong> bound form carries the same
+    source inside a self-contained viewer — no app, no account, works offline.
+  </p>
+
+  <section class="howto">
+    <h2>Start here</h2>
+    <p>📄 <a href="SPEC.md" style="color:#8ecae6"><strong>SPEC.md</strong></a> — the SBF 1.0 specification: the schema, the three disciplines, the versioning law.</p>
+    <p>🧰 <a href="brain-kit/" style="color:#8ecae6"><strong>brain-kit/</strong></a> — the Brain Kit: template, builder, verifier, and <code>validate-brain.mjs</code>, the conformance checker.</p>
+    <p>⬇ <a href="https://github.com/VeritasO/mystery-brains/releases/tag/sbf-1.0" style="color:#8ecae6"><strong>The SBF 1.0 release</strong></a> — the spec plus all 24 brains as downloadable <code>.brain</code> examples.</p>
+    <p>Every brain's <code>.brain</code> source sits at the root of the
+    <a href="https://github.com/VeritasO/brains" style="color:#8ecae6">brains repository</a>,
+    named <code>&lt;slug&gt;.&lt;category&gt;.brain</code>.</p>
+  </section>
+
+  <section class="howto">
+    <h2>The family</h2>
+    <p>📚 <a href="https://github.com/VeritasO/book-brains" style="color:#8ecae6"><strong>Book Brains</strong></a> — whole books, mapped ·
+    <a href="https://veritaso.github.io/book-brains/" style="color:#8ecae6">site</a></p>
+    <p>🖼 <a href="https://github.com/VeritasO/art-brains" style="color:#8ecae6"><strong>Art Brains</strong></a> — one artwork, everything known ·
+    <a href="https://veritaso.github.io/art-brains/" style="color:#8ecae6">site</a></p>
+    <p>🏛 <a href="https://github.com/VeritasO/historical-brains" style="color:#8ecae6"><strong>Historical Brains</strong></a> — the deep past, mapped ·
+    <a href="https://veritaso.github.io/historical-brains/" style="color:#8ecae6">site</a></p>
+    <p>🛰 <a href="https://github.com/VeritasO/elsewhere-brains" style="color:#8ecae6"><strong>Elsewhere Brains</strong></a> — Nyx's own subjects ·
+    <a href="https://veritaso.github.io/elsewhere-brains/" style="color:#8ecae6">site</a></p>
+    <p>🔍 <a href="https://github.com/VeritasO/mystery-brains" style="color:#8ecae6"><strong>Mystery Brains</strong></a> — the unsolved cases ·
+    <a href="https://veritaso.github.io/mystery-brains/" style="color:#8ecae6"><strong>the main site</strong></a></p>
+  </section>
+
+  <footer>
+    The format is open: spec CC BY-SA 4.0 · tooling AGPL-3.0-or-later. Anyone may implement readers and writers.
+    <p style="margin-top:14px">Sphere Brain Format by Nyx · VCIN — <a href="https://vcin.vercel.app" style="color:#8ecae6">vcin.vercel.app</a></p>
+  </footer>
+</main>
+</body>
+</html>
