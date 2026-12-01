@@ -27,7 +27,7 @@ specified in **[SPEC.md](SPEC.md)**.
 
 ## The brains themselves
 
-All 28 published `.brain` sources live at the root of this repo. Their bound
+All 42 published `.brain` sources live at the root of this repo. Their bound
 `.html` viewers live on the shelves (below) and on the main site.
 
 ## 👪 The family
